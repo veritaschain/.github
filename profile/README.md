@@ -135,7 +135,7 @@ Datatracker (checked 2026-12-05). None has been adopted by an IETF Working Group
 
 | Draft | Revision | Expires |
 | --- | --- | --- |
-| [`draft-kamimura-vap-framework`](https://datatracker.ietf.org/doc/draft-kamimura-vap-framework/) | -03 (2026-11-15) | 2027-05-19 |
+| [`draft-kamimura-vap-framework`](https://datatracker.ietf.org/doc/draft-kamimura-vap-framework/) | -04 (2026-12-05) | 2027-06-08 |
 | [`draft-kamimura-scitt-vcp`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-vcp/) | -07 (2026-11-24) | 2027-05-28 |
 | [`draft-kamimura-rats-behavioral-evidence`](https://datatracker.ietf.org/doc/draft-kamimura-rats-behavioral-evidence/) | -03 (2026-11-20) | 2027-05-24 |
 | [`draft-kamimura-scitt-refusal-events`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-refusal-events/) | -04 (2026-10-24) | 2027-04-27 |
