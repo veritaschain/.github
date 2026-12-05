@@ -314,16 +314,16 @@ LAP -05编辑者将所属列为AILEX LLC / VSO。AILEX对本产品参考具有�
 
 **Preprint.** *Hybrid Post-Quantum Signatures for Tamper-Evident Audit Trails:
 Formal Security Analysis and Design Trade-offs.* Zenodo, 13 December 2025
-(record creator: VeritasChain Standards Organization).
-https://zenodo.org/records/17920524
+(creator on the record: Tokachi Kamimura, affiliation VeritasChain Standards
+Organization). https://zenodo.org/records/17920524
 
 > This paper presents a research-oriented cryptographic design and formal security analysis;
 > it is **not** a finalized protocol specification.
 
 **Preprint.** *Why Open Cryptographic Standards Matter for AI Auditability: A
 Systematic Case for Third-Party Verifiable Audit Infrastructure.* Zenodo,
-16 December 2025 (record creator: VeritasChain Standards Organization).
-https://zenodo.org/records/17947483
+16 December 2025 (creator on the record: Tokachi Kamimura, affiliation
+VeritasChain Standards Organization). https://zenodo.org/records/17947483
 
 **AI Decision Auditability Benchmark (v1.0).** A
 [benchmark published in `vcp-spec`](https://github.com/veritaschain/vcp-spec/tree/main/benchmark)
