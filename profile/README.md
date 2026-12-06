@@ -141,6 +141,10 @@ Datatracker (checked 2026-12-05). None has been adopted by an IETF Working Group
 | [`draft-kamimura-scitt-refusal-events`](https://datatracker.ietf.org/doc/draft-kamimura-scitt-refusal-events/) | -04 (2026-10-24) | 2027-04-27 |
 | [`draft-vso-cpp-core`](https://datatracker.ietf.org/doc/draft-vso-cpp-core/) | -04 (2026-10-24) | 2027-04-27 |
 
+The dates in this table are those printed in each draft. For the RATS draft they
+differ by one day from the Datatracker record, which gives the `-03` posting as
+2026-11-21 04:12 UTC and the expiry as 2027-05-25.
+
 Individual submissions are works in progress. They are not RFCs or IETF-endorsed
 standards and have no formal standing in the IETF standards process.
 
