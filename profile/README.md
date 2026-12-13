@@ -96,16 +96,35 @@ explanatory material, not regulator endorsement or a guarantee of compliance.
 
 ## Open questions and change control
 
-Both specifications publish what is known to be wrong or undecided. None of the
-items below is an adopted change.
+Both specifications publish what is known to be wrong or undecided. The only
+adopted changes below are the two VCP decisions of 13 December 2026. Every other
+item is unadopted.
 
 | Specification | Where open items are recorded | Change path |
 | --- | --- | --- |
 | **VAP v1.2** | [Known issues](https://github.com/veritaschain/vap-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [CHANGE-002 preparation register](https://github.com/veritaschain/vap-spec/blob/main/proposals/CHANGE-002-CANDIDATES.md) | The change path of VAP v1.2 §10.3 is not yet operational; the decision inputs still needed are listed in the [proposed change-control preparation](https://github.com/veritaschain/vap-spec/blob/main/governance/PROPOSED-CHANGE-PROCESS.md). |
-| **VCP v1.2** | [Known issues](https://github.com/veritaschain/vcp-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [change-proposal register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md) | The interim change-control procedure (VCP-CP-2026-001) is under public review, which closes no earlier than 2026-12-08 04:00 UTC. Decisions on other proposals wait for its outcome. |
+| **VCP v1.2** | [Known issues](https://github.com/veritaschain/vcp-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [change-proposal register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md) | The interim change-control procedure ([VCP-PROC-001](https://github.com/veritaschain/vcp-spec/blob/main/CHANGE-CONTROL.md)) has been in effect since 13 December 2026. A change is adopted only when its [decision record](https://github.com/veritaschain/vcp-spec/tree/main/decisions) is merged. Decisions are made by a sole Editor affiliated with VeritasChain Co., Ltd.; no independent reviewer has been recorded and no independent appeals body exists. |
 
 Recent entries:
 
+- **13 December 2026.** Two VCP decision records were merged.
+  [VCP-DR-2026-001](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-001.md)
+  brought the interim change-control procedure into effect.
+  [VCP-DR-2026-002](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-002.md)
+  adopted a rule of precedence among the annex, normative text, JSON Schema,
+  examples and translations (Class M). Neither changes a v1.2 file or the
+  `v1.2.0` tag, and the precedence rule is not yet published in a versioned
+  specification. Both public reviews received no comments, and the Editor
+  decided alone. Three VCP proposals are under public review and unadopted:
+  integrity errata notices
+  ([CP-2026-003](https://github.com/veritaschain/vcp-spec/issues/51), closing
+  no earlier than 2026-12-27 06:11 UTC), an optional detached witness for
+  retained evidence
+  ([CP-2026-008](https://github.com/veritaschain/vcp-spec/issues/54),
+  2027-01-12 06:41 UTC) and versioned event commitments with
+  evidence-preserving migration
+  ([CP-2026-009](https://github.com/veritaschain/vcp-spec/issues/55),
+  2027-02-11 06:41 UTC). The VAP change path is unchanged.
 - **5 December 2026.** Questions were recorded on renewing existing evidence
   before its signature, hash or trust assumptions deteriorate, and on the
   algorithm registry and hybrid-signature policy
