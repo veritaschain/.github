@@ -26,6 +26,21 @@
 
 ---
 
+## AI needs a Flight Recorder
+
+**Would you spot a price change after an order was signed?**
+[Compare three cases for one sample order](https://github.com/veritaschain/vcp-sdk/tree/main/examples/explorer-demo)
+in the VeritasChain Protocol (VCP) demo. See how a changed price differs from a
+missing trusted key. Even the intact batch is indeterminate
+without external anchor evidence.
+
+[Try the offline SDK](https://github.com/veritaschain/vcp-sdk) ·
+[Open VCP Explorer](https://veritaschain.org/explorer/app/) ·
+[Read the trading specification](https://github.com/veritaschain/vcp-spec)
+
+Follow **@veritaschain** for new verification examples and open questions about
+AI records. VSO publishes these first-party examples for evaluation.
+
 ## What VSO publishes
 
 VSO is operated by VeritasChain Co., Ltd. It aims for vendor neutrality through
