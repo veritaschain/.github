@@ -65,7 +65,7 @@ ISO/IEC JTC 1/SC 42, ITU-T or any other established standards body.
 
 ## Status
 
-Checked 5 December 2026. Publication and implementation are separate statuses;
+Checked 15 December 2026. Publication and implementation are separate statuses;
 publication is not independent validation or certification.
 
 | Item | Confirmed public status |
@@ -77,6 +77,7 @@ publication is not independent validation or certification.
 | **SDK interfaces and reference code** | The [archived SDK interface repository](https://github.com/veritaschain/vcp-sdk-spec) retains the historical v1.0 Release Candidate and informative VCP v1.1 materials. The [VCP v1.1 reference implementation](https://github.com/veritaschain/vcp-rta-reference) is published. An [offline core for VCP v1.2](https://github.com/veritaschain/vcp-sdk) (unreleased development source; package metadata `0.1.0`; first-party; Python, TypeScript, MQL5) is published on GitHub only. None of these is a certified SDK or a package-registry distribution. |
 | **Explorer** | [API](https://github.com/veritaschain/vcp-explorer-api) and [GUI](https://github.com/veritaschain/vcp-explorer-gui) repositories are published; consult each repository's implementation status and setup instructions. |
 | **Research implementation and reproduction kit** | **Experimental and unadopted**. Kit `b1af0dc`; subject `c8ccf97`. Internal validation is recorded; **independent third-party reproduction has not been established**. |
+| **LTEP research and the CA01 case** | **Unadopted research** on preserving evidence over time. The synthetic [LTEP-CA01 case](https://github.com/veritaschain/vap-spec/blob/main/experiments/ltep/ca01/README.md) has 43 first-party tests in five suites, plus one standalone verifier and three case reviews recorded as external. These are **not counted** as external implementations or independent reproductions. |
 
 VCP v1.1 and v1.2 alignment with VAP v1.2 is under review, and full conformance
 has not been established.
@@ -88,7 +89,10 @@ has not been established.
 **Implementation.** The [implementation disclosure](https://github.com/veritaschain/vap-spec#implementation-status-mandatory-disclosure),
 reviewed on 11 November 2026, retains the counts published on 25 October 2026:
 zero external implementations and zero Evidence Packs accepted in proceedings.
-The review date does not assert a newly measured global count.
+The review date does not assert a newly measured global count. A
+[note of 15 December 2026](https://github.com/veritaschain/vap-spec/blob/main/disclosures/2026-12-15-ca01-external-reviews.md)
+records that the external contributions on the synthetic LTEP-CA01 case leave
+both counts at zero, and that VSO reports no count of independent verifications.
 
 **Commercial claims — correction of 24 October 2026.** The earlier commercial
 contract figure has not been substantiated by reconciliation with primary
@@ -122,6 +126,17 @@ item is unadopted.
 
 Recent entries:
 
+- **14–15 December 2026.** Can a reviewer establish that a model was approved
+  before it ran? VSO put that question to regulators, innovation teams and
+  research organizations in
+  [117 enquiries](https://github.com/veritaschain/vap-spec/blob/main/disclosures/2026-12-14-vap-outreach.md)
+  and published
+  [three PDFs for offline review](https://github.com/veritaschain/vap-spec/blob/main/research-distribution/2026-12-14-vap-review/README.md).
+  In the synthetic LTEP-CA01 case, eight signatures verify and nine digest
+  references match, yet the records leave the order of approval and deployment
+  open. The enquiry record establishes no approval, adoption or conformance.
+  Long-Term Evidence Preservation (LTEP) is unadopted research. No requirement,
+  candidate text or published count changed.
 - **13 December 2026.** Two VCP decision records were merged.
   [VCP-DR-2026-001](https://github.com/veritaschain/vcp-spec/blob/main/decisions/VCP-DR-2026-001.md)
   brought the interim change-control procedure into effect.
@@ -165,7 +180,7 @@ reviewed.
 ## Internet-Drafts (IETF)
 
 The following five VSO individual Internet-Drafts are active in the IETF
-Datatracker (checked 2026-12-05). None has been adopted by an IETF Working Group.
+Datatracker (checked 2026-12-15). None has been adopted by an IETF Working Group.
 
 | Draft | Revision | Expires |
 | --- | --- | --- |
