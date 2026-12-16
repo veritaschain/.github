@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://veritaschain.org">Website</a> •
+  <a href="https://veritaschain.org/vso/">About VSO</a> •
   <a href="https://github.com/veritaschain/vap-spec">VAP framework</a> •
   <a href="https://github.com/veritaschain/vcp-spec">VCP specification</a> •
   <a href="https://veritaschain.org/incidents/">Incident records</a> •
@@ -37,6 +37,9 @@ without external anchor evidence.
 [Try the offline SDK](https://github.com/veritaschain/vcp-sdk) ·
 [Open VCP Explorer](https://veritaschain.org/explorer/app/) ·
 [Read the trading specification](https://github.com/veritaschain/vcp-spec)
+
+Read the [VCP SDK installation and verification guide](https://veritaschain.org/vcp/sdk/)
+for version details and the limits of offline checks.
 
 Follow **@veritaschain** for new verification examples and open questions about
 AI records. VSO publishes these first-party examples for evaluation.
@@ -298,6 +301,11 @@ Each record states what VSO verified on the date shown and is not updated as a
 live case tracker. The records do not establish VAP implementation or
 effectiveness in the reported incidents.
 
+To cite a finding, include its record ID and review date. The
+[press kit](https://veritaschain.org/press/#cite) and
+[日本語の引用ガイド](https://veritaschain.org/press/ja/#cite) include an example and
+BibTeX and RIS files for a dated snapshot.
+
 ---
 
 ## Unadopted research implementation and reproduction kit
@@ -401,6 +409,7 @@ for guidelines.
 
 | Channel | Link |
 |---------|------|
+| VSO overview | [日本語](https://veritaschain.org/vso/ja/) · [中文](https://veritaschain.org/vso/zh/) |
 | Website | [veritaschain.org](https://veritaschain.org) |
 | Email | [info@veritaschain.org](mailto:info@veritaschain.org) |
 | Technical | [technical@veritaschain.org](mailto:technical@veritaschain.org) |
