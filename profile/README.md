@@ -68,7 +68,7 @@ ISO/IEC JTC 1/SC 42, ITU-T or any other established standards body.
 
 ## Status
 
-Checked 17 December 2026. Publication and implementation are separate statuses;
+Checked 19 December 2026. Publication and implementation are separate statuses;
 publication is not independent validation or certification.
 
 | Item | Confirmed public status |
@@ -130,8 +130,31 @@ item is unadopted.
 
 Recent entries:
 
+- **17–18 December 2026.** By 18 December VSO had sent its
+  [VAP technical enquiries](https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md)
+  to 1,026 institutions. As of 08:50 JST that day, staff at 56 of them had
+  sent 63 replies, and none reported technical validation of VAP.
+  Two public hosting incidents led VSO to record
+  [four gaps in the VAP Internet-Draft](https://github.com/veritaschain/vap-spec/blob/main/proposals/hosting-environment-compromise/README.md)
+  (register row P14,
+  [discussion #140](https://github.com/veritaschain/vap-spec/issues/140)):
+  where signing keys sit, who decides attribution, whether records are
+  available during a provider outage, and how restored records are checked.
+  The record is an informative discussion with no candidate text, and it makes
+  no prevention claim. The offline
+  [publication exercise](https://github.com/veritaschain/vap-spec/blob/main/experiments/publication-review/README.md)
+  gained timeout, retry and recovery cases. A question on the SCITT list about
+  replaying registration checks after a key rollover received replies. VSO's
+  notes of
+  [16 December](https://github.com/veritaschain/vap-spec/blob/main/maintenance/2026-12-16/scitt-registration-replay.md)
+  and
+  [17 December](https://github.com/veritaschain/vap-spec/blob/main/maintenance/2026-12-17/registration-check-reporting.md)
+  record what it could confirm from public files, and the question remains
+  open. All of this is first-party and unadopted. No requirement, candidate
+  text or published count changed.
 - **16 December 2026.** VSO reported on the
-  [VAP technical enquiries opened on 14–16 December](https://github.com/veritaschain/vap-spec/blob/main/disclosures/2026-12-16-vap-enquiries.md):
+  [VAP technical enquiries opened on 14–16 December](https://github.com/veritaschain/vap-spec/blob/ca17ec1ee3fdecd9ce16dea0001f93de26223b84/disclosures/2026-12-16-vap-enquiries.md)
+  (the report as it stood that day; later figures are in the entry above):
   staff at 23 of 483 institutions sent 28 replies, and none reported technical
   validation of VAP. The LTEP-CA01 case gained approval-scope and
   retry-evidence tests, which brings VSO's own tests to 58 in seven suites. A
@@ -195,7 +218,7 @@ reviewed.
 ## Internet-Drafts (IETF)
 
 The following five VSO individual Internet-Drafts are active in the IETF
-Datatracker (checked 2026-12-15). None has been adopted by an IETF Working Group.
+Datatracker (checked 2026-12-19). None has been adopted by an IETF Working Group.
 
 | Draft | Revision | Expires |
 | --- | --- | --- |
