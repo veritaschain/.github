@@ -68,7 +68,7 @@ ISO/IEC JTC 1/SC 42, ITU-T or any other established standards body.
 
 ## Status
 
-Checked 19 December 2026. Publication and implementation are separate statuses;
+Checked 26 December 2026. Publication and implementation are separate statuses;
 publication is not independent validation or certification.
 
 | Item | Confirmed public status |
@@ -81,7 +81,7 @@ publication is not independent validation or certification.
 | **Explorer** | [API](https://github.com/veritaschain/vcp-explorer-api) and [GUI](https://github.com/veritaschain/vcp-explorer-gui) repositories are published; consult each repository's implementation status and setup instructions. |
 | **VAP research implementation and its reproduction kit (24 October 2026)** | **Experimental and unadopted**. Kit `b1af0dc`; subject `c8ccf97`. Internal validation is recorded; **independent third-party reproduction has not been established**. |
 | **VCP reproduction kit (16 December 2026)** | A [first-party kit](https://github.com/veritaschain/vcp-reproduction-kit), separate from the research kit above. It reruns the vcp-sdk tests and the LTEP-CA01 checks at pinned commits and includes a first-party verifier written without the SDK source. It is **not an independent reproduction**, and VSO had received no reproduction report for it as of 17 December 2026. |
-| **LTEP research and the CA01 case** | **Unadopted research** on preserving evidence over time. The synthetic [LTEP-CA01 case](https://github.com/veritaschain/vap-spec/blob/main/experiments/ltep/ca01/README.md) has 58 first-party tests in seven suites, plus one standalone verifier and three case reviews recorded as external. These are **not counted** as external implementations or independent reproductions. |
+| **LTEP research and the CA01 case** | **Unadopted research** on preserving evidence over time. The synthetic [LTEP-CA01 case](https://github.com/veritaschain/vap-spec/blob/main/experiments/ltep/ca01/README.md) has 71 first-party tests in eight files ([VSO's local run of 21 December 2026](https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)), plus one standalone verifier and three case reviews recorded as external. These are **not counted** as external implementations or independent reproductions. |
 
 VCP v1.1 and v1.2 alignment with VAP v1.2 is under review, and full conformance
 has not been established.
@@ -125,11 +125,42 @@ item is unadopted.
 
 | Specification | Where open items are recorded | Change path |
 | --- | --- | --- |
-| **VAP v1.2** | [Known issues](https://github.com/veritaschain/vap-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [CHANGE-002 preparation register](https://github.com/veritaschain/vap-spec/blob/main/proposals/CHANGE-002-CANDIDATES.md) | The change path of VAP v1.2 §10.3 is not yet operational; the decision inputs still needed are listed in the [proposed change-control preparation](https://github.com/veritaschain/vap-spec/blob/main/governance/PROPOSED-CHANGE-PROCESS.md). |
-| **VCP v1.2** | [Known issues](https://github.com/veritaschain/vcp-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [change-proposal register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md) | The interim change-control procedure ([VCP-PROC-001](https://github.com/veritaschain/vcp-spec/blob/main/CHANGE-CONTROL.md)) has been in effect since 13 December 2026. A change is adopted only when its [decision record](https://github.com/veritaschain/vcp-spec/tree/main/decisions) is merged. Decisions are made by a sole Editor affiliated with VeritasChain Co., Ltd.; no independent reviewer has been recorded and no independent appeals body exists. |
+| **VAP v1.2** | [Known issues](https://github.com/veritaschain/vap-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [CHANGE-002 preparation register](https://github.com/veritaschain/vap-spec/blob/main/proposals/CHANGE-002-CANDIDATES.md); [working draft for the next revision](https://github.com/veritaschain/vap-spec/blob/main/proposals/next-revision-working-draft/README.md) (unadopted, version unassigned) | The change path of VAP v1.2 §10.3 is not yet operational; the decision inputs still needed are listed in the [proposed change-control preparation](https://github.com/veritaschain/vap-spec/blob/main/governance/PROPOSED-CHANGE-PROCESS.md). A [proposed interim procedure](https://github.com/veritaschain/vap-spec/blob/main/governance/CHANGE-CONTROL.md) (proposed VAP-PROC-001) has been under public review as [VAP-CP-2026-001](https://github.com/veritaschain/vap-spec/issues/166) since 21 December 2026, closing no earlier than 2027-01-20 00:17 UTC. It is not in effect, and the review is not one under §10.3. |
+| **VCP v1.2** | [Known issues](https://github.com/veritaschain/vcp-spec/blob/main/spec/v1.2/README.md#known-issues-in-v12-informative); [change-proposal register](https://github.com/veritaschain/vcp-spec/blob/main/decisions/REGISTER.md); [working draft of a possible v1.3](https://github.com/veritaschain/vcp-spec/blob/main/proposals/v1.3-working-draft-2026-12-21/README.md) (unadopted, no version number assigned) | The interim change-control procedure ([VCP-PROC-001](https://github.com/veritaschain/vcp-spec/blob/main/CHANGE-CONTROL.md)) has been in effect since 13 December 2026. A change is adopted only when its [decision record](https://github.com/veritaschain/vcp-spec/tree/main/decisions) is merged. Decisions are made by a sole Editor affiliated with VeritasChain Co., Ltd.; no independent reviewer has been recorded and no independent appeals body exists. |
 
 Recent entries:
 
+- **19–25 December 2026.** VSO proposed an
+  [interim change-control procedure for VAP](https://github.com/veritaschain/vap-spec/blob/224b349eff84cb2de4753a46c5370754252d5c36/governance/CHANGE-CONTROL.md)
+  and opened its public review
+  ([VAP-CP-2026-001](https://github.com/veritaschain/vap-spec/issues/166),
+  from 2026-12-21 00:17 UTC, closing no earlier than 2027-01-20 00:17 UTC).
+  The procedure is not in effect, and the review is not one under VAP v1.2
+  §10.3. Two working drafts each collect existing texts in one document: a
+  [VAP draft for the next revision](https://github.com/veritaschain/vap-spec/blob/main/proposals/next-revision-working-draft/README.md)
+  with no version assigned, and a
+  [draft of a possible VCP v1.3](https://github.com/veritaschain/vcp-spec/blob/main/proposals/v1.3-working-draft-2026-12-21/README.md).
+  Neither is adopted or a release, and neither opens a review. On 25 December
+  VSO re-checked the regulatory and standards references in its public
+  repositories against primary sources and updated eight of them. The
+  [corrections log](https://veritaschain.org/vso/corrections/) lists what was
+  wrong, and the
+  [VAP review record](https://github.com/veritaschain/vap-spec/blob/main/maintenance/2026-12-25/regulatory-reference-review.md#4-not-verified)
+  lists what was not verified. SCRAPI, which VAP v1.2 §11.1 lists as an
+  Internet-Draft, was published as
+  [RFC 10103](https://www.rfc-editor.org/info/rfc10103); the passage is
+  recorded as a VAP known issue. Tokachi Kamimura sent two comments to the
+  IETF Last Call on the SCITT working group's CCF profile
+  ([19 December](https://mailarchive.ietf.org/arch/msg/last-call/PSJ9YCQnT4-XD-Blt3Hi7YDeU24/),
+  [25 December](https://mailarchive.ietf.org/arch/msg/last-call/1F6ica1SLGKB4wq-N-IG15DGJe4/)).
+  They are individual participation and change no VCP requirement. By
+  24 December, staff at 99 of the 1,026 institutions that received VSO's
+  [VAP technical enquiries](https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/disclosures/2026-12-16-vap-enquiries.md)
+  had sent 114 replies, and none reported technical validation of VAP. The
+  LTEP-CA01 case gained observation-order, authority and retry tests, which
+  brings VSO's own tests to 71 in eight files. All of this is first-party and
+  unadopted. No requirement or published count changed, and no proposal was
+  adopted.
 - **17–18 December 2026.** By 18 December VSO had sent its
   [VAP technical enquiries](https://github.com/veritaschain/vap-spec/blob/707902f69edaf27cd597c53a396696e77ce02ed9/disclosures/2026-12-16-vap-enquiries.md)
   to 1,026 institutions. As of 08:50 JST that day, staff at 56 of them had
@@ -154,7 +185,7 @@ Recent entries:
   text or published count changed.
 - **16 December 2026.** VSO reported on the
   [VAP technical enquiries opened on 14–16 December](https://github.com/veritaschain/vap-spec/blob/ca17ec1ee3fdecd9ce16dea0001f93de26223b84/disclosures/2026-12-16-vap-enquiries.md)
-  (the report as it stood that day; later figures are in the entry above):
+  (the report as it stood that day; later figures are in the entries above):
   staff at 23 of 483 institutions sent 28 replies, and none reported technical
   validation of VAP. The LTEP-CA01 case gained approval-scope and
   retry-evidence tests, which brings VSO's own tests to 58 in seven suites. A
@@ -218,7 +249,7 @@ reviewed.
 ## Internet-Drafts (IETF)
 
 The following five VSO individual Internet-Drafts are active in the IETF
-Datatracker (checked 2026-12-19). None has been adopted by an IETF Working Group.
+Datatracker (checked 2026-12-26). None has been adopted by an IETF Working Group.
 
 | Draft | Revision | Expires |
 | --- | --- | --- |
