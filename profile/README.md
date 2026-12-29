@@ -80,7 +80,7 @@ publication is not independent validation or certification.
 | **SDK interfaces and reference code** | The [archived SDK interface repository](https://github.com/veritaschain/vcp-sdk-spec) retains the historical v1.0 Release Candidate and informative VCP v1.1 materials. The [VCP v1.1 reference implementation](https://github.com/veritaschain/vcp-rta-reference) is published. An [offline core for VCP v1.2](https://github.com/veritaschain/vcp-sdk) (unreleased development source; package metadata `0.1.0`; first-party; Python, TypeScript, MQL5) is published on GitHub only. None of these is a certified SDK or a package-registry distribution. |
 | **Explorer** | [API](https://github.com/veritaschain/vcp-explorer-api) and [GUI](https://github.com/veritaschain/vcp-explorer-gui) repositories are published; consult each repository's implementation status and setup instructions. |
 | **VAP research implementation and its reproduction kit (24 October 2026)** | **Experimental and unadopted**. Kit `b1af0dc`; subject `c8ccf97`. Internal validation is recorded; **independent third-party reproduction has not been established**. |
-| **VCP reproduction kit (16 December 2026)** | A [first-party kit](https://github.com/veritaschain/vcp-reproduction-kit), separate from the research kit above. It reruns the vcp-sdk tests and the LTEP-CA01 checks at pinned commits and includes a first-party verifier written without the SDK source. It is **not an independent reproduction**, and VSO had received no reproduction report for it as of 17 December 2026. |
+| **VCP reproduction kit (16 December 2026)** | A [first-party kit](https://github.com/veritaschain/vcp-reproduction-kit), separate from the research kit above. It reruns the vcp-sdk tests and the LTEP-CA01 checks at pinned commits and includes a first-party verifier written without the SDK source. The kit is **not itself an independent reproduction**. As of 29 December 2026 VSO had received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2) for it, with matching counts from the reporter's own server; [it is not counted](https://github.com/veritaschain/vcp-reproduction-kit#reports-received) as an independent reproduction. |
 | **LTEP research and the CA01 case** | **Unadopted research** on preserving evidence over time. The synthetic [LTEP-CA01 case](https://github.com/veritaschain/vap-spec/blob/main/experiments/ltep/ca01/README.md) has 71 first-party tests in eight files ([VSO's local run of 21 December 2026](https://github.com/veritaschain/vap-spec/blob/7c60fba81cdcd013349fae40d014bc5a900dc280/experiments/ltep/ca01/first-party-results.md#recheck-on-21-december-2026)), plus one standalone verifier and three case reviews recorded as external. These are **not counted** as external implementations or independent reproductions. |
 
 VCP v1.1 and v1.2 alignment with VAP v1.2 is under review, and full conformance
@@ -97,6 +97,9 @@ The review date does not assert a newly measured global count. A
 [note of 15 December 2026](https://github.com/veritaschain/vap-spec/blob/main/disclosures/2026-12-15-ca01-external-reviews.md)
 records that the external contributions on the synthetic LTEP-CA01 case leave
 both counts at zero, and that VSO reports no count of independent verifications.
+The later reviews and the reproduction report in the
+[entry of 29 December 2026](#open-questions-and-change-control) change neither
+statement.
 
 **Commercial claims — correction of 24 October 2026.** The earlier commercial
 contract figure has not been substantiated by reconciliation with primary
@@ -130,6 +133,20 @@ item is unadopted.
 
 Recent entries:
 
+- **29 December 2026.** VSO updated its record of reviews and reports. It had
+  received one [reproduction report](https://github.com/veritaschain/vcp-reproduction-kit/issues/2)
+  for the [VCP reproduction kit](https://github.com/veritaschain/vcp-reproduction-kit),
+  filed on 24 December (UTC). The reporter ran the kit twice on their own server
+  and reported the expected counts. The report says that this is not an
+  independent verification of the specification. Since 15 December the VAP
+  repository has also recorded five reviews of synthetic cases by named
+  reviewers: two in
+  [recovery evidence](https://github.com/veritaschain/vap-spec/blob/main/experiments/recovery-evidence/README.md)
+  and three in
+  [publication review](https://github.com/veritaschain/vap-spec/blob/main/experiments/publication-review/revisions.md).
+  Those entries do not state the reviewers' relationship to VSO. None of the six
+  is counted as an external implementation or an independent reproduction. No
+  requirement or published count changed.
 - **19–25 December 2026.** VSO proposed an
   [interim change-control procedure for VAP](https://github.com/veritaschain/vap-spec/blob/224b349eff84cb2de4753a46c5370754252d5c36/governance/CHANGE-CONTROL.md)
   and opened its public review
